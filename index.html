@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elemental — falling-sand sandbox</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌋</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🌋 Elemental</h1>
+  <p class="tag">a falling-sand physics sandbox</p>
+  <div id="stats">—</div>
+</header>
+
+<section id="palette" aria-label="Element palette"></section>
+
+<section id="stage">
+  <canvas id="view" width="384" height="240"></canvas>
+</section>
+
+<section id="controls">
+  <label class="ctl">Brush
+    <input type="range" id="brush" min="1" max="24" value="5">
+    <span id="brush-val" class="mono">5</span>
+  </label>
+  <span class="ctl seg" id="speed">
+    <button class="btn active" data-speed="1">1×</button><button class="btn" data-speed="2">2×</button><button class="btn" data-speed="3">3×</button>
+  </span>
+  <button class="btn" id="pause">⏸ Pause</button>
+  <button class="btn" id="step">⏭ Step</button>
+  <button class="btn" id="clear">🗑 Clear</button>
+  <button class="btn" id="scene">♻ Scene</button>
+  <button class="btn" id="save">📷 PNG</button>
+</section>
+
+<footer>
+  draw with mouse or touch · right-drag erases · <kbd>shift</kbd>-draw replaces ·
+  <kbd>space</kbd> pause · <kbd>[</kbd> <kbd>]</kbd> brush size · <kbd>1</kbd>–<kbd>0</kbd> pick elements · <kbd>e</kbd> eraser · <kbd>c</kbd> clear
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
